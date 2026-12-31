@@ -1,0 +1,11 @@
+{
+  "name": "minsky-web",
+  "version": "1.0.0",
+  "description": "Stock-flow consistent and DSGE economic models in the browser, after Minsky",
+  "author": "Minseong Kim",
+  "license": "GPL-3.0-or-later",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs", "test": "node tests/run.mjs", "start": "python3 -m http.server 8765" },
+  "devDependencies": { "esbuild": "^0.28.0" }
+}
