@@ -2,7 +2,7 @@
 
 Build and run economic models with money and debt in your browser. This is an unofficial port of [Minsky](https://github.com/highperformancecoder/minsky) by Steve Keen and Russell Standish, with a workbench for DSGE models added.
 
-**Use it now: https://YOUR-NAME.github.io/YOUR-REPO/**
+**Use it now: https://mkimacad.github.io/minsky-port/**
 
 ![The Diagram tab, with stocks as red tanks, three balance sheets, and plots](images/diagram.webp)
 
