@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Copyright 2026 Minseong Kim. GNU GPL, version 3 or later. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minsky web: economic models with money and debt</title>
+<meta name="description" content="Build and run economic models with money and debt in your browser. A port of Minsky by Steve Keen and Russell Standish, with a DSGE workbench.">
+<meta property="og:title" content="Minsky web"><meta property="og:description" content="Build and run economic models with money and debt in your browser."><meta property="og:type" content="website">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="./"><svg width="22" height="26" viewBox="0 0 22 26" aria-hidden="true"><path d="M2 2v18a4 4 0 0 0 4 4h10a4 4 0 0 0 4-4V2" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M4 12q3.5-3 7 0t7 0v7.5a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 4 19.5z" fill="#ff5378"/></svg>Minsky web</a><nav><a href="guide.html">User guide</a><a data-repo hidden>Source code</a></nav></header>
+<main>
+  <section class="hero">
+    <div><h1>See where the money goes</h1>
+    <p>Build an economy out of balance sheets, run it, and watch every payment move from one account to another. It opens in your browser, with nothing to install.</p>
+    <p class="go"><a class="btn" href="web-noclaude/minsky-web.html">Open Minsky web</a> <a href="guide.html">Read the guide</a></p></div>
+    <a class="shot" href="web-noclaude/minsky-web.html"><img src="images/diagram.webp" width="1920" height="1140" alt="The app’s Diagram tab: red tanks for stocks, boxes for variables, three balance sheets, and plots of wages, debt and money."></a>
+  </section>
+
+  <section class="pair">
+    <div><h2>Every payment has two ends</h2>
+    <p>Money that leaves one account has to arrive in another. Godley tables hold you to that: each row must balance, and each asset must be someone’s debt.</p>
+    <p>You can also find feedback loops, check units, import tables of data, and open models from Minsky, Vensim, Stella and Modelica.</p></div>
+    <img src="images/flows.webp" loading="lazy" alt="Payments between banks, firms and workers, drawn as red pipes as wide as each payment.">
+  </section>
+
+  <section class="pair flip">
+    <div><h2>Test a DSGE model’s accounts</h2>
+    <p>Paste a model in Dynare’s format. The app solves it, then shows where its accounts break: goods that vanish, or interest paid on bonds nobody holds.</p>
+    <p>It fills in wages and profits from first-order conditions, and tells you which equations come from the model and which had to be deduced.</p></div>
+    <img src="images/dsge.webp" loading="lazy" alt="A payments table for a Rotemberg model, with households’ sum short by 19.89 percent of output.">
+  </section>
+
+  <section><h2>Two versions</h2>
+    <div class="scroll"><table>
+      <thead><tr><td></td><th scope="col">Browser version</th><th scope="col">Claude version</th></tr></thead>
+      <tbody>
+      <tr><th scope="row">Best for</th><td>Using it now, or offline</td><td>Building models by describing them to Claude</td></tr>
+      <tr><th scope="row">Runs</th><td>In any current browser</td><td>As an artifact on claude.ai. It also opens here, with the Claude features switched off</td></tr>
+      <tr><th scope="row">Your models are kept</th><td>In your browser, and as files you save</td><td>Privately with the artifact on claude.ai</td></tr>
+      <tr><th scope="row">Folder</th><td><code>web-noclaude</code></td><td><code>claude-artifact</code></td></tr>
+      <tr><th scope="row">Get it</th><td><a href="web-noclaude/minsky-web.html">Open it</a> or <a href="web-noclaude/minsky-web.html" download="minsky-web.html">download the one file</a></td><td><a href="claude-artifact/app/">Look at it here</a></td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section class="cred"><h2>Credits and licence</h2>
+    <p>Minsky was created by Steve Keen and Russell Standish. This is an unofficial port of <a href="https://github.com/highperformancecoder/minsky">the desktop program</a>, which they have not reviewed or endorsed.</p>
+    <p>Copyright 2026 Minseong Kim. The code was written with Claude, Anthropic’s AI model. It is free software under the <a href="LICENSE">GNU General Public License</a>, version 3 or later: you may use, change and share it, and what you share must stay free with its source.</p>
+  </section>
+</main>
+<script>
+// On GitHub Pages the address gives away the repository, so the source link can be filled in.
+(() => { const m = /^([^.]+)\.github\.io$/i.exec(location.hostname); if (!m) return; const r = location.pathname.split('/')[1]; const u = 'https://github.com/' + m[1] + '/' + (r && !/\.html$/.test(r) ? r : m[1] + '.github.io'); document.querySelectorAll('[data-repo]').forEach(a => { a.href = u; a.hidden = false; }); })();
+</script>
+</body>
+</html>
