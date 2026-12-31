@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minsky web</title><link rel="artifact-thumbnail" href="thumb.png">
+<meta name="claude:search" content="A browser version of the Minsky economics modelling app. People build stock-flow consistent models by describing them to Claude or by hand with Godley tables, formulas, sliders and plots, open Minsky, Vensim, XMILE and Modelica files, see feedback loops, check units, watch who pays whom in a Phillips diagram, and slice imported tables of data. A DSGE view solves Dynare-style models that people paste or describe to Claude, shows where they break stock-flow consistency, and compares results under different readings. Recent models are saved for each person. Looks like a white canvas with red water tanks.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="app.css">
+</head><body>
+<header>
+  <b class="brand"><svg width="22" height="26" viewBox="0 0 22 26" aria-hidden="true"><path d="M2 2v18a4 4 0 0 0 4 4h10a4 4 0 0 0 4-4V2" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M4 12q3.500-3 7 0t7 0v7.500a2.500 2.500 0 0 1-2.500 2.500h-9A2.500 2.500 0 0 1 4 19.500z" fill="#ff5378"/></svg>Minsky</b>
+  <div class="menu"><button id="mBtn" aria-haspopup="true" aria-expanded="false">File ▾</button><div id="mPop" class="pop" hidden></div></div>
+  <nav id="tabs" role="tablist"></nav>
+  <span class="grow"></span>
+  <button id="undo" title="Undo (Ctrl+Z)" aria-label="Undo">↶</button><button id="redo" title="Redo (Ctrl+Shift+Z)" aria-label="Redo">↷</button>
+  <claude-share></claude-share>
+</header>
+<main id="main"><p class="boot">Opening the model…</p></main>
+<footer id="time" hidden>
+  <button id="play" aria-label="Play">▶</button>
+  <input id="scrub" type="range" min="0" max="500" value="500" aria-label="Time">
+  <output id="tOut"></output>
+  <details id="simBox"><summary>Run settings</summary><div class="pop up" id="simPop"></div></details>
+  <span id="stat" role="status"></span>
+</footer>
+<div id="toast" role="status" hidden></div><input type="file" id="file" accept=".mky,.mdl,.xmile,.stmx,.itmx,.xml,.mo,.json,.mod,.csv,.tsv,.txt" hidden>
+<div id="tip" hidden></div>
+<script type="module" src="app.js"></script>
+</body></html>
